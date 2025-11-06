@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KEISYA CINTA ADISTI</title>
+  <link rel="stylesheet" href="STYLE.css">
+  <link rel="stylesheet" href="RESPONSIVE.css">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2&display=swap" rel="stylesheet">
+  <style>
+    /* ======== DASAR ======== */
+    body {
+      font-family: 'Baloo 2', cursive;
+      background-color: #ffe4f1;
+      color: #4b004b;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #ffb6c1;
+      padding: 15px 0;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 15px;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: #4b004b;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .nav-links li a:hover,
+    .nav-links li a.active {
+      color: #fff;
+    }
+
+    .page {
+      display: none;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .page.active {
+      display: block;
+    }
+
+    /* ===== HOME ===== */
+    #home .photo-gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    #home .photo-gallery img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid #ff69b4;
+      transition: 0.3s;
+    }
+
+    #home .photo-gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    #home .content {
+      margin-top: 0;
+    }
+
+    #home h1 {
+      margin-top: 10px;
+      font-size: 2em;
+      color: #ff1493;
+    }
+
+    #home p {
+      font-size: 1.1em;
+      margin-top: -5px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #ff69b4;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #ff85c1;
+      transform: scale(1.05);
+    }
+
+    /* ===== ABOUT ===== */
+    #about {
+      text-align: center;
+    }
+
+    #about .about-img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      border: 5px solid #ff69b4;
+      margin-bottom: 20px;
+    }
+
+    #about h2 {
+      color: #ff1493;
+    }
+
+    #about p {
+      width: 80%;
+      margin: 0 auto 20px auto;
+      font-size: 1.1em;
+    }
+
+    #about .download-btn {
+      display: inline-block;
+      background-color: #ff69b4;
+      color: #fff;
+      padding: 10px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    #about .download-btn:hover {
+      background-color: #ff85c1;
+      transform: scale(1.05);
+    }
+
+    /* ===== SKILL ===== */
+    #skill {
+      text-align: center;
+    }
+
+    #skill h2 {
+      color: #ff1493;
+      margin-bottom: 30px;
+    }
+
+    #skill .skill-container {
+      display: flex;
+      align-items: center; /* sejajarkan vertikal */
+      justify-content: center; /* sejajarkan horizontal */
+      gap: 30px;
+      flex-wrap: wrap;
+      margin: 0 auto;
+      max-width: 900px;
+    }
+
+    #skill .skill-img {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      border: 5px solid #ff69b4;
+      object-fit: cover;
+      transform: translateY(10px); /* sedikit menengah agar tidak terlalu tinggi */
+      transition: 0.3s;
+    }
+
+    #skill .skill-img:hover {
+      transform: scale(1.05) translateY(10px);
+    }
+
+    #skill p {
+      flex: 1;
+      max-width: 500px;
+      text-align: left;
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      text-align: center;
+      background-color: #ffb6c1;
+      padding: 10px 0;
+      font-weight: bold;
+      color: #4b004b;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigasi -->
+  <header>
+    <nav class="navbar">
+      <div class="logo"></div>
+      <ul class="nav-links" id="navMenu">
+        <li><a href="#" class="nav-item active" data-page="HOME">HOME</a></li>
+        <li><a href="#" class="nav-item" data-page="about">ABOUT</a></li>
+        <li><a href="#" class="nav-item" data-page="skill">SKILL</a></li>
+        <li><a href="#" class="nav-item" data-page="certificate">CERTIFICATE</a></li>
+        <li><a href="#" class="nav-item" data-page="contact">CONTACT</a></li>
+      </ul>
+      <div class="menu-toggle" id="menuToggle"></div>
+    </nav>
+  </header>
+
+  <!-- Halaman -->
+  <main>
+    <!-- HOME -->
+    <section id="HOME" class="page active">
+      <div class="photo-gallery">
+        <img src="FOTO HOME1.jpeg" alt="Foto 1">
+        <img src="FOTO HOME2.jpeg" alt="Foto 2">
+        <img src="FOTO HOME3.jpeg" alt="Foto 3">
+        <img src="FOTO HOME4.jpeg" alt="Foto 4">
+      </div>
+      <div class="content">
+        <h1 class="fixed-text">HELLO! I'AM KEISYA CINTA ADISTI</h1>
+        <p>Selamat Datang di Web Portofolio Saya</p>
+        <a href="CV CINTA KELAS 11.pdf" download class="download-btn">📄 Download CV</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="page hidden">
+      <img src="FOTO ABOUT.jpeg" alt="Lotso" class="about-img">
+      <h2>ABOUT ME</h2>
+      <p>
+        Halo! Saya Keisya Cinta Adisti,biasa di panggil Cinta, pelajar jurusan Teknik Komputer dan Jaringan yang memiliki cita-cita menjadi seorang Web Developer dan Designer profesional. Saya menyukai dunia digital karena di sanalah kreativitas dan logika berpadu untuk menciptakan sesuatu yang bermanfaat. Dengan kemampuan di bidang jaringan, desain, dan pengembangan web, saya ingin terus belajar dan berinovasi agar dapat menciptakan solusi teknologi yang berdampak positif bagi banyak orang.
+      </p>
+    </section>
+
+    <!-- SKILL -->
+    <section id="skill" class="page hidden">
+  <h2>SKILL</h2>
+  <div class="skill-container">
+    <img src="FOTO SKILL.jpeg" alt="Skill" class="skill-img">
+    <ul class="skill-list">
+      <li>Instalasi Sistem Operasi (Windows, Linux, dan lainnya)</li>
+      <li>Perakitan dan Perawatan Komputer</li>
+      <li>Instalasi dan Konfigurasi Jaringan LAN dan WLAN</li>
+      <li>Setting IP Address dan Subnetting</li>
+      <li>Instalasi Server (DNS, DHCP, Web, dan lainnya)</li>
+      <li>Pemahaman Dasar Mikrotik dan Cisco</li>
+      <li>Troubleshooting Jaringan</li>
+      <li>Pemrograman Dasar (HTML, CSS, JavaScript)</li>
+      <li>Pengelolaan Database</li>
+      <li>Keamanan Jaringan (Network Security Dasar)</li>
+    </ul>
+  </div>
+</section>
+
+
+    <!-- CERTIFICATE -->
+<section id="certificate" class="page hidden">
+  <h2>CERTIFICATE</h2>
+  <div class="cert-container">
+    <div class="cert-item">
+      <img src="SERTI1.jpeg" alt="Sertifikat 1">
+      <p>FORTINET</p>
+    </div>
+    <div class="cert-item">
+      <img src="SERTI2.jpeg" alt="Sertifikat 2">
+      <p>FORTINET</p>
+    </div>
+    <div class="cert-item">
+      <img src="SERTI3.jpeg" alt="Sertifikat 3">
+      <p>FORTINET</p>
+    </div>
+    <div class="cert-item">
+      <img src="SERTI4.jpeg" alt="Sertifikat 4">
+      <p>NETWORK VUNDAMENTAL</p>
+    </div>
+    <div class="cert-item">
+      <img src="SERTI5.jpeg" alt="Sertifikat 5">
+      <p>VIRTUAL MACHINE FUNDAMENTAL</p>
+    </div>
+    <div class="cert-item">
+      <img src="SERTI6.jpeg" alt="Sertifikat 6">
+      <p>CCNA</p>
+    </div>
+  </div>
+</section>
+
+    <!-- CONTACT -->
+<section id="contact" class="page hidden">
+  <h2>CONTACT</h2>
+  <p>Hubungi Saya Klik Dibawah</p>
+
+  <div class="contact-container">
+    <!-- WhatsApp -->
+    <a href="https://wa.me/qr/BJRR2XKZQVSGJ1" target="_blank" class="contact-item box">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WA Logo" class="contact-logo">
+      <p>WhatsApp</p>
+    </a>
+
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/cybertaa_/" target="_blank" class="contact-item box">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram Logo" class="contact-logo">
+      <p>Instagram</p>
+    </a>
+
+    <!-- Gmail -->
+    <a href="mailto:keisyacintaadisti@gmail.com" target="_blank" class="contact-item box">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" alt="Gmail Logo" class="contact-logo">
+      <p>Gmail</p>
+    </a>
+
+    <!-- Google Maps -->
+    <a href="https://www.google.com/maps/place/SMKN+1+Nglegok" target="_blank" class="contact-item box">
+      <img src="logo_maps-removebg-preview.png" alt="Maps Logo" class="contact-logo">
+      <p>Lokasi Saya</p>
+    </a>
+  </div>
+</section>
+  </main>
+
+  <footer>
+    <p>© 2025 Portofolio KEISYA CINTA ADISTI. Dibuat dengan penuh cinta 💖</p>
+  </footer>
+
+  <script src="MAIN.js"></script>
+</body>
+</html>

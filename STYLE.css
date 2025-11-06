@@ -1,0 +1,847 @@
+/* 🌸 THEME: SOFT PINK BLEND AESTHETIC */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #fff5f8;
+  color: #503046;
+  transition: background 0.3s ease;
+}
+
+/* ===== HEADER ===== */
+header {
+  background: linear-gradient(120deg, #ffb6c1, #ff8fb3);
+  color: white;
+  padding: 18px 0;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 15px rgba(255, 182, 193, 0.4);
+  backdrop-filter: blur(6px);
+  border-bottom: 2px solid #ffd9e1;
+}
+
+.navbar {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.4em;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-shadow: 0 2px 5px rgba(255, 182, 193, 0.7);
+}
+.logo::before {
+  content: "KEISYA CINTA ADISTI";
+  font-size: 1.5em;
+  animation: floatLogo 3s ease-in-out infinite;
+}
+@keyframes floatLogo {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+/* Navigasi */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 18px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+.nav-links a:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  transform: translateY(-2px);
+}
+.nav-links a.active {
+  background-color: rgba(255, 255, 255, 0.35);
+}
+
+/* ===== SECTION ===== */
+/* ===== HALAMAN HOME ===== */
+#home {
+  text-align: center;
+  padding: 100px 20px 50px;
+}
+
+/* Naikkan teks sedikit agar lebih dekat ke gambar */
+#home .content {
+  margin-top: -20px; /* ✨ teks naik sedikit, bisa ubah sesuai selera (-10px s/d -30px) */
+}
+
+#home .fixed-text {
+  font-size: 2.2em;
+  color: #ff1493;
+  margin-bottom: 10px;
+}
+
+#home p {
+  color: #4b004b;
+  font-size: 1.2em;
+  margin-bottom: 25px; /* jarak bawah diperkecil biar makin rapat dengan gambar */
+}
+
+#home .photo-gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 10px; /* kurangi jarak antara teks dan gambar */
+}
+
+#home .photo-gallery img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 5px solid #ff69b4;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+#home .photo-gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== BUTTON ===== */
+.btn {
+  background-color: #ff8fb3;
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  background-color: #ffb6c1;
+  transform: scale(1.05);
+}
+
+/* ===== PHOTO GALLERY ===== */
+.photo-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+.photo-gallery img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 3px solid #ffb6c1;
+  box-shadow: 0 4px 10px rgba(255, 182, 193, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.photo-gallery img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 18px rgba(255, 182, 193, 0.5);
+}
+
+/* ===== ABOUT ===== */
+.about-img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 5px solid #ffd9e1;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 12px rgba(255, 182, 193, 0.4);
+}
+
+/* ===== SKILLS ===== */
+.skill-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+.skill-img {
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 3px solid #ffb6c1;
+  background-color: #fffafd;
+  box-shadow: 0 5px 10px rgba(255, 182, 193, 0.3);
+}
+.skill-container p {
+  max-width: 480px;
+  color: #503046;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* ===== CERTIFICATE ===== */
+#certificate {
+  text-align: center;
+  padding: 50px 20px;
+  margin-top: 80px; /* 🔽 tambahkan jarak agar tidak tertutup navbar */
+}
+
+#certificate h2 {
+  font-size: 2em;
+  color: #ff1493;
+  margin-bottom: 20px;
+}
+
+#certificate .cert-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  justify-items: center;
+}
+
+#certificate .cert-gallery img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 4px solid #ff69b4;
+  transition: transform 0.3s ease;
+}
+
+#certificate .cert-gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== CONTACT ===== */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+.contact-item.box {
+  width: 160px;
+  height: 160px;
+  background: #ffe8ef;
+  border: 3px solid #ffb6c1;
+  border-radius: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #503046;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 12px rgba(255, 182, 193, 0.25);
+}
+.contact-item.box:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px rgba(255, 182, 193, 0.5);
+}
+.contact-logo {
+  width: 55px;
+  height: 55px;
+  margin-bottom: 8px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: linear-gradient(120deg, #ffb6c1, #ff8fb3);
+  color: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: 40px;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+  box-shadow: 0 -4px 15px rgba(255, 182, 193, 0.4);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .skill-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .contact-item.box {
+    width: 180px;
+    height: 180px;
+  }
+}
+.page h1 {
+  margin-top: 0;
+  padding-top: 80px;
+  font-size: 2em;
+  color: #503046;
+  font-weight: bold;
+}
+.page p {
+  max-width: 600px;
+  margin: 20px auto;
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+/* ====== BODY & TEMA UMUM ====== */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #fff5f8; /* Pink pastel lembut */
+  color: #4b004b;
+  overflow-x: hidden;
+}
+
+/* ====== NAVBAR FIXED ====== */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #ffb6d1;
+  box-shadow: 0 2px 10px rgba(255, 182, 193, 0.5);
+  padding: 15px 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+nav a {
+  color: #4b004b;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 18px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ff69b4;
+}
+
+/* ====== SEMUA HALAMAN ====== */
+section.page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  /* Tengah vertikal */
+  align-items: center;      /* Tengah horizontal */
+  text-align: center;
+  min-height: 100vh;
+  padding: 120px 20px 60px; /* Tambah padding atas supaya tidak ketutup navbar */
+  background-color: #fff5f8;
+  transition: all 0.6s ease;
+  box-sizing: border-box;
+}
+
+.page.hidden {
+  display: none;
+}
+
+.page.active {
+  display: flex;
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(25px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ====== TEKS DAN TOMBOL ====== */
+.page h1, .page h2 {
+  font-size: 2.2em;
+  color: #4b004b;
+  margin-bottom: 15px;
+  text-shadow: 0 2px 6px rgba(255, 182, 193, 0.5);
+}
+
+.page p {
+  max-width: 600px;
+  line-height: 1.7;
+  font-size: 1.1em;
+  color: #5e2750;
+  margin-bottom: 25px;
+}
+
+/* ====== TOMBOL ====== */
+.btn {
+  background-color: #ff9ecb;
+  color: #4b004b;
+  padding: 12px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(255, 182, 193, 0.4);
+}
+.btn:hover {
+  background-color: #ffb6d1;
+  transform: scale(1.08);
+}
+
+/* ====== GALERI, SKILL, SERTIFIKAT, KONTAK ====== */
+.photo-gallery, 
+.skill-container, 
+.cert-container, 
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* ====== KONTAK BOX ====== */
+.contact-item.box {
+  background: #ffdeeb;
+  border: 3px solid #ff9ecb;
+  border-radius: 20px;
+  padding: 20px;
+  width: 160px;
+  height: 160px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  color: #4b004b;
+  font-weight: bold;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.contact-item.box:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(255, 182, 193, 0.5);
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background: #ffb6c1;
+  color: white;
+  text-align: center;
+  padding: 12px 0;
+  font-size: 0.95em;
+}
+/* ===== SERTIFIKAT ===== */
+#certificate {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+#certificate h2 {
+  color: #ff1493;
+  margin-bottom: 30px;
+}
+
+.cert-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.cert-item {
+  background-color: #fff;
+  border: 3px solid #ffb6c1;
+  border-radius: 20px;
+  padding: 15px;
+  width: 90%;
+  max-width: 300px;
+  box-shadow: 0 4px 8px rgba(255, 182, 193, 0.6);
+  transition: 0.3s;
+}
+
+.cert-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(255, 105, 180, 0.6);
+}
+
+.cert-item img {
+  width: 100%;
+  height: 180px;
+  border-radius: 15px;
+  object-fit: cover;
+  border: 3px solid #ff69b4;
+}
+
+.cert-item p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #4b004b;
+}
+/* ===== SERTIFIKAT ===== */
+#certificate {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+#certificate h2 {
+  color: #ff1493;
+  margin-bottom: 30px;
+}
+
+.cert-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 kolom */
+  gap: 25px;
+  justify-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.cert-item {
+  background-color: #fff;
+  border: 3px solid #ffb6c1;
+  border-radius: 20px;
+  padding: 15px;
+  width: 90%;
+  max-width: 280px;
+  box-shadow: 0 4px 8px rgba(255, 182, 193, 0.6);
+  transition: 0.3s;
+}
+
+.cert-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(255, 105, 180, 0.6);
+}
+
+.cert-item img {
+  width: 100%;
+  height: 180px;
+  border-radius: 15px;
+  object-fit: cover;
+  border: 3px solid #ff69b4;
+}
+
+.cert-item p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #4b004b;
+}
+
+/* Responsif: tablet dan HP */
+@media (max-width: 900px) {
+  .cert-container {
+    grid-template-columns: repeat(2, 1fr); /* 2 kolom */
+  }
+}
+
+@media (max-width: 600px) {
+  .cert-container {
+    grid-template-columns: 1fr; /* 1 kolom di HP */
+  }
+}
+/* ===== NAVIGASI ===== */
+header {
+  background-color: #ffb6c1;
+  padding: 8px 0; /* sebelumnya 15px, sekarang lebih kecil */
+  text-align: center;
+  font-weight: bold;
+  position: fixed; /* biar selalu di atas */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1em; /* sedikit lebih kecil */
+}
+
+.logo img {width: auto;}
+
+
+/* --- HALAMAN (SUPAYA TIDAK TERTUTUP) --- */
+main {
+  margin-top: 90px; /* jarak agar konten tidak tertimpa header */
+}
+
+/* Kalau ingin lebih halus untuk semua section */
+section.page {
+  padding-top: 20px;
+}
+/* ===== KONTAK ===== */
+#contact {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+#contact h2 {
+  color: #ff1493;
+  margin-bottom: 10px;
+}
+
+#contact p {
+  margin-bottom: 35px;
+  color: #4b004b;
+  font-size: 1.1em;
+}
+
+/* Grid kontak */
+.contact-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* lebih kecil */
+  gap: 35px; /* jarak antar box diperlebar */
+  justify-items: center;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+/* Box kontak */
+.contact-item {
+  background-color: #fff;
+  border: 3px solid #ffb6c1;
+  border-radius: 20px;
+  width: 140px; /* sedikit lebih kecil */
+  height: 140px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(255, 182, 193, 0.5);
+  text-decoration: none;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-item:hover {
+  transform: scale(1.07);
+  background-color: #ffe4f1;
+  box-shadow: 0 8px 16px rgba(255, 105, 180, 0.6);
+}
+
+/* Logo dan teks */
+.contact-logo {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 10px;
+}
+
+.contact-item p {
+  color: #4b004b;
+  font-weight: bold;
+  font-size: 0.95em;
+}
+/* ===== HALAMAN ABOUT ===== */
+#about {
+  text-align: center;
+  padding: 100px 20px 50px; /* atas ditambah agar konten turun */
+}
+
+#about .about-img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  border: 5px solid #ff69b4;
+  object-fit: cover;
+  margin-top: 30px; /* ✨ gambar sedikit turun agar tidak tertutup navbar */
+}
+
+#about h2 {
+  color: #ff1493;
+  margin-top: 20px;
+}
+
+#about p {
+  max-width: 700px;
+  margin: 10px auto 30px;
+  color: #4b004b;
+  line-height: 1.6;
+  font-size: 1.1em;
+}
+
+/* Tombol Download VC */
+.download-btn {
+  display: inline-block;
+  background-color: #ff69b4;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  background-color: #ff1493;
+  transform: scale(1.05);
+}
+/* ===== HALAMAN SKILL ===== */
+#skill {
+  text-align: center;
+  padding: 80px 20px 50px; /* ✨ kurangi padding atas biar semua naik sedikit */
+}
+
+#skill h2 {
+  color: #ff1493;
+  margin-top: -15px; /* ✨ judul naik sedikit */
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#skill .skill-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#skill .skill-img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  border: 5px solid #ff69b4;
+  object-fit: cover;
+}
+
+#skill p {
+  max-width: 500px;
+  text-align: left;
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-top: -15px;
+  color: #4b004b;
+}
+#home .content {
+  margin-top: -20px; /* ✨ teks naik sedikit */
+}
+#home h1 {
+  margin-top: 5px; /* lebih rapat ke atas */
+  font-size: 2em;
+  color: #ff1493;
+}
+
+#home p {
+  font-size: 1.1em;
+  margin-top: -10px; /* teks lebih dekat ke judul */
+}
+
+.btn {
+  margin-top: 10px; /* tombol sedikit naik */
+}
+/* ===== HOME ===== */
+#home {
+  text-align: center;
+  padding: 20px 10px; /* dikurangi lagi */
+}
+
+#home .photo-gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px; /* sebelumnya 15px */
+  margin-bottom: 5px; /* jarak gambar ke teks sangat rapat */
+}
+
+#home .photo-gallery img {
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #ff69b4;
+  transition: 0.3s;
+}
+
+#home .photo-gallery img:hover {
+  transform: scale(1.05);
+}
+
+#home .content {
+  margin-top: -20px; /* teks dinaikkan supaya dekat gambar */
+}
+
+#home h1 {
+  margin-top: 0; /* hilangkan jarak tambahan */
+  font-size: 1.9em;
+  color: #ff1493;
+}
+
+#home p {
+  font-size: 1.05em;
+  margin-top: -10px; /* teks deskripsi sangat dekat ke judul */
+}
+
+.btn {
+  display: inline-block;
+  background-color: #ff69b4;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-top: 5px; /* tombol lebih rapat ke teks */
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #ff85c1;
+  transform: scale(1.05);
+}
+/* ===== ABOUT (versi lebih rapat) ===== */
+#about {
+  text-align: center;
+  margin-top: -20px; /* mendekatkan ke header */
+  padding-top: 20px; /* sedikit jarak agar tidak menempel */
+}
+
+#about .about-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 4px solid #ff69b4;
+  margin-bottom: 10px; /* jarak antar gambar dan teks dikurangi */
+}
+
+#about h2 {
+  color: #ff1493;
+  margin-top: 5px; /* lebih rapat ke gambar */
+  margin-bottom: 8px;
+}
+
+#about p {
+  width: 75%;
+  margin: 0 auto 10px auto; /* jarak bawah lebih kecil */
+  font-size: 1.05em;
+  line-height: 1.5;
+}
+
+#about .download-btn {
+  background-color: #ff69b4;
+  color: #fff;
+  padding: 8px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  margin-top: 5px; /* tombol lebih dekat ke teks */
+}
+
+#about .download-btn:hover {
+  background-color: #ff85c1;
+  transform: scale(1.05);
+}
